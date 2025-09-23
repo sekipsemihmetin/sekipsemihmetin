@@ -3,27 +3,30 @@
 <h3 align="center">.NET Full Stack Developer — building scalable APIs & clean UIs</h3>
 
 <p align="center">
+Based in Ankara, Türkiye • Open to collaboration & opportunities
+</p>
+
+<p align="center">
   <a href="mailto:metin.sekipsemih@gmail.com">📧 Email</a> •
   <a href="https://www.linkedin.com/in/%C5%9Fekip-semih-metin/">💼 LinkedIn</a>
+
 </p>
 
 ---
 
 ### 🚀 About Me
-- Junior Full-Stack Developer focused on **ASP.NET Core (MVC/Web API)**, **Entity Framework Core**, and **clean, layered architectures**.  
-- Comfortable across the stack: **C# backend** + **React/JS + Bootstrap** on the front.  
+
+- Junior Full-Stack Developer focused on **ASP.NET Core (MVC/Web API)**, **Entity Framework Core**, and **clean, layered architectures**.
+- Comfortable across the stack: **C# backend** + **React/JS + Bootstrap** on the front.
 - Long-term goal: grow into **Software Architecture**, with deeper work in **microservices**, **cloud**, and **mobile**.
 
-> Ankara, Türkiye • Open to collaboration & opportunities
+### 🏗 Featured Projects
 
----
-
-### 🧩 Tech Stack
-**Backend:** C#, .NET / .NET Core, ASP.NET Core MVC & Web API, EF Core, LINQ, REST  
-**Frontend:** HTML5, CSS3, Bootstrap, JavaScript (Basics), React (Basics), Responsive UI  
-**Mobile:** Flutter (Basic), Dart (Basic)  
-**Database:** MS SQL Server, MySQL • Code-First & DB-First • Solid SQL fundamentals  
-**DevOps & Tools:** Git/GitHub, Azure DevOps, Docker (Basic)
+| Project                                                     | Description                                                                                                                                                                                                            | Stack                                                                    | Live                                                         |
+| ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------ |
+| **Ahba İklimlendirme — Corporate Website**                  | Full frontend with **HTML/CSS/JS**, dynamic content via **ASP.NET MVC**, SMTP email integration, and deployment to production.                                                                                         | ASP.NET MVC, HTML, CSS, JavaScript                                       | [ahbaiklimlendirme.com.tr](https://ahbaiklimlendirme.com.tr) |
+| **INOVO DIGITAL — Promotion Management System**             | Multi-layered backend (**BLL/DAL/API**) with **RESTful APIs**, **EF Core**, **LINQ**. Includes **Quartz.NET** for scheduled background jobs (auto-expire promos), **Mail** notifications, admin dashboard & reporting. | ASP.NET MVC, REST API, EF Core, LINQ, Quartz.NET, HTML, CSS, JS          | —                                                            |
+| **ExamApp — AI-Assisted Exam Platform** (Team / Internship) | **Onion Architecture**, **ASP.NET Core MVC + Web API**, **OpenAI** integration, **Hangfire** jobs, **MailKit**, **RESX** multi-language UI.                                                                            | ASP.NET Core, EF Core, OpenAI, Hangfire, MailKit, MVC, RESX, HTML/CSS/JS | —                                                            |
 
 <p>
   <img alt="C#" src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white&labelColor=239120&color=555">
@@ -42,65 +45,65 @@
   <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white&labelColor=0078D7&color=555">
 </p>
 
+<details>
+  <summary>🧩 <b>Tech Stack<b/></summary>
+  
+**Backend:** C#, .NET / .NET Core, ASP.NET Core MVC & Web API, EF Core, LINQ, REST  
+**Frontend:** HTML5, CSS3, Bootstrap, JavaScript (Basics), React (Basics), Responsive UI  
+**Mobile:** Flutter (Basic), Dart (Basic)  
+**Database:** MS SQL Server, MySQL • Code-First & DB-First • Solid SQL fundamentals  
+**DevOps & Tools:** Git/GitHub, Azure DevOps, Docker (Basic)
+
+</details>
+
+<details>
+  <summary>💼 <b>Experience</b></summary>
+
+| Role                                     | Company                  | Period    | Highlights                                                                         |
+| ---------------------------------------- | ------------------------ | --------- | ---------------------------------------------------------------------------------- |
+| **Full Stack Developer (Intern)**        | Rint Bilişim Danışmanlık | 2025–     | Backend API development, layered architectures, background jobs, mail integrations |
+| **Full Stack Developer (Intern)**        | BilgeAdam Teknoloji      | 2024–2025 | MVC/Web API, Identity, Mapster, FluentValidation, Git workflows                    |
+| **Aircraft/Avionics Technician (Co-op)** | TUSAŞ                    | 2018–2019 | A320 NEO structural assembly & ANKA Aksungur electronics integration/testing       |
+
+</details>
+
+<details>
+  <summary>🎓 <b>Education & Upskilling</b></summary>
+
+| Institution / Program                               | Period    |
+| --------------------------------------------------- | --------- |
+| **Dokuz Eylül Üniversitesi**                        | 2024–2025 |
+| **BilgeAdam Akademi — .NET Full-Stack Development** | 2020–2022 |
+| **Ankara Darüşşifa Havacılık Lisesi**               | 2015–2019 |
+
+</details>
+
+✅ **Certifications**: Back-End Web Dev with .NET, ASP.NET Core Tracks, SQL Tracks, Git/GitHub, Flutter Bootcamp
+
 ---
 
-### 🏗 Featured Projects
-- **Ahba İklimlendirme — Corporate Website**  
-  Full frontend with **HTML/CSS/JS**, dynamic content via **ASP.NET MVC**, SMTP email integration, and deployment to prod.  
-  🔗 Live: https://ahbaiklimlendirme.com.tr  
-  _Stack:_ ASP.NET MVC, HTML, CSS, JavaScript
+### 🌱 Currently
 
-- **INOVO DIGITAL — Promotion Management System**  
-  Multi-layered backend (**BLL/DAL/API**) with **RESTful APIs**, **EF Core**, **LINQ**.  
-  **Quartz.NET** for scheduled background jobs (auto-expire promos), **Mail** notifications, admin dashboard & reporting.  
-  _Stack:_ ASP.NET MVC, REST API, EF Core, LINQ, Quartz.NET, HTML, CSS, JS
-
-- **ExamApp — AI-Assisted Exam Platform** (Team / Internship)  
-  **Onion Architecture**, **ASP.NET Core MVC + Web API**, **OpenAI** integration, **Hangfire** jobs, **MailKit**, **RESX** multi-language UI.  
-  _Stack:_ ASP.NET Core, EF Core, OpenAI, Hangfire, MailKit, MVC, RESX, HTML/CSS/JS
-
-> 👉 Pin these repositories on your profile when public. If private, add short case-study READMEs with screenshots/gifs.
-
----
-
-### 💼 Experience
-- **Full Stack Developer (Intern)** — Rint Bilişim Danışmanlık (2025– )  
-  Backend API development, layered architectures, background jobs, mail integrations.
-- **Full Stack Developer (Intern)** — BilgeAdam Teknoloji (2024–2025)  
-  MVC/Web API, Identity, Mapster, FluentValidation, Git workflows.
-- **Aircraft/Avionics Technician (Co-op)** — TUSAŞ (2018–2019)  
-  A320 NEO structural assembly & ANKA Aksungur electronics integration/testing.
-
----
-
-### 🎓 Education & Upskilling
-- **Dokuz Eylül Üniversitesi** — 2024–2025  
-- **BilgeAdam Akademi — .NET Full-Stack Development** — 2020–2022  
-- **Ankara Darüşşifa Havacılık Lisesi** — 2015–2019  
-- Certifications (selection): **Back-End Web Dev with .NET**, **ASP.NET Core Tracks**, **SQL** tracks, **Git/GitHub**, **Flutter Bootcamp**.
+- Sharpening **.NET API design**, validation & error handling patterns.
+- Exploring **microservices** and **cloud deployment** best practices.
+- Iterating UI with **Bootstrap + React** for fast, clean UX.
 
 ---
 
 ### 📫 Contact
+
 - Email: **metin.sekipsemih@gmail.com**
 - LinkedIn: **/in/şekip-semih-metin/**
 - Location: **Ankara / Türkiye**
 
 ---
 
-### 🌱 Currently
-- Sharpening **.NET API design**, validation & error handling patterns.  
-- Exploring **microservices** and **cloud deployment** best practices.  
-- Iterating UI with **Bootstrap + React** for fast, clean UX.
-
----
-
 <details>
 <summary><b>🇹🇷 Türkçe Öz</b></summary>
 
-- **.NET Core (MVC/Web API)** ve **EF Core** odağında, katmanlı mimariyle kurumsal uygulamalar geliştiriyorum.  
-- Frontend’de **HTML/CSS/Bootstrap/JS** ve temel **React** ile kullanıcı dostu arayüzler üretiyorum.  
-- Hedefim: **mikroservis**, **bulut** ve **mobil** alanlarında derinleşip uzun vadede **yazılım mimarı** olmak.  
+- **.NET Core (MVC/Web API)** ve **EF Core** odağında, katmanlı mimariyle kurumsal uygulamalar geliştiriyorum.
+- Frontend’de **HTML/CSS/Bootstrap/JS** ve temel **React** ile kullanıcı dostu arayüzler üretiyorum.
+- Hedefim: **mikroservis**, **bulut** ve **mobil** alanlarında derinleşip uzun vadede **yazılım mimarı** olmak.
 - Öne çıkan projeler: **Ahba İklimlendirme** (canlı), **INOVO Digital Promosyon**, **ExamApp** (AI + çoklu dil).
 </details>
 
