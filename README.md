@@ -11,6 +11,10 @@ Based in Ankara, Türkiye • Open to collaboration & opportunities
   <a href="https://www.linkedin.com/in/%C5%9Fekip-semih-metin/">💼 LinkedIn</a>
 
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sekipsemihmetin&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
 
 ---
 
