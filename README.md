@@ -10,23 +10,23 @@
 ---
 
 ### ⚡ Technical Philosophy
-In the world of modern software, I focus on more than just writing code; I prioritize building **clean**, **sustainable**, and **high-performance systems**[cite: 1]. By integrating the "zero-error" discipline from my background in the aviation industry, I engineer scalable backend solutions[cite: 1].
+In the world of modern software, I focus on more than just writing code; I prioritize building **clean**, **sustainable**, and **high-performance systems**. By integrating the "zero-error" discipline from my background in the aviation industry, I engineer scalable backend solutions[cite: 1].
 
-- 🛠 **Core Stack:** .NET 8, ASP.NET Core Web API, EF Core[cite: 1].
-- 🏗 **Architecture:** Onion Architecture, Layered Architecture, OOP & SOLID Principles[cite: 1].
-- 📱 **Mobile:** Cross-platform mobile application development with **Flutter & Dart**[cite: 1].
-- ☁️ **Infrastructure:** Docker, SQL Server, Azure DevOps[cite: 1].
+- 🛠 **Core Stack:** .NET 8, ASP.NET Core Web API, EF Core.
+- 🏗 **Architecture:** Onion Architecture, Layered Architecture, OOP & SOLID Principles.
+- 📱 **Mobile:** Cross-platform mobile application development with **Flutter & Dart**.
+- ☁️ **Infrastructure:** Docker, SQL Server, Azure DevOps.
 
 ---
 
 ### 📂 Engineering Focus Areas
 
-> "Beyond the interfaces, I am driven by the data flow and architectural design at the heart of the system."[cite: 1]
+> "Beyond the interfaces, I am driven by the data flow and architectural design at the heart of the system."
 
-*   **Advanced API Design:** Developing enterprise-grade RESTful APIs with robust security and documentation[cite: 1].
-*   **Background Tasks & Logic:** Orchestrating complex asynchronous workflows using Quartz.NET and Hangfire[cite: 1].
-*   **Data Integrity:** Designing optimized database schemas and high-performance querying processes using EF Core and T-SQL[cite: 1].
-*   **Identity & Security:** Implementing Role-Based Access Control (RBAC) and secure authentication frameworks[cite: 1].
+*   **Advanced API Design:** Developing enterprise-grade RESTful APIs with robust security and documentation.
+*   **Background Tasks & Logic:** Orchestrating complex asynchronous workflows using Quartz.NET and Hangfire.
+*   **Data Integrity:** Designing optimized database schemas and high-performance querying processes using EF Core .
+*   **Identity & Security:** Implementing Role-Based Access Control (RBAC) and secure authentication frameworks.
 
 ---
 
